@@ -1,4 +1,4 @@
-# DevOps Onboarding & Deployment Roadmap: Active Directory to Red Hat IdM
+# 🚀 DevOps Onboarding & Deployment Roadmap: Active Directory to Red Hat IdM
 
 Welcome to the **Enterprise IAM Modernization Blueprint** workspace. This Wiki home page serves as our master chronological deployment guide, onboarding manual, and operational map.
 
@@ -6,7 +6,7 @@ To help you get up to speed quickly, this document is structured as a **DevOps F
 
 ---
 
-## The Decoupled Target Architecture
+## 🏗️ The Decoupled Target Architecture
 
 Our blueprint decouples secure infrastructure-level OS accounts from application-level Single Sign-On (SSO) credentials. This design eliminates single points of failure, administrative overlap, and synchronization lag across our 150–300 server footprint.
 
@@ -34,7 +34,7 @@ Our blueprint decouples secure infrastructure-level OS accounts from application
 
 ---
 
-## Chronological Deployment Journey
+## 🗺️ Chronological Deployment Journey
 
 ```
   [Strategic Alignment]       [Infrastructure Setup]         [Forest Bridging]
@@ -134,7 +134,7 @@ Our blueprint decouples secure infrastructure-level OS accounts from application
 
 ---
 
-## Project Navigation Map
+## 🤝 Project Navigation Map
 
 To keep our automation and documentation perfectly aligned, we separate our resources based on their lifecycle:
 
